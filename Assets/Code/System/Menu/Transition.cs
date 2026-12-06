@@ -7,6 +7,7 @@ public class Transition : MonoBehaviour
 {
     public void TransitionToMainMenu()
     {
+        Debug.Log("Scene Main menu");
         SceneManager.LoadScene("MainMenu");
     }
 
